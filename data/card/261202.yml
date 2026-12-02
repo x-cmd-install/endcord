@@ -1,0 +1,153 @@
+about:
+  description: "The most feature rich Discord TUI client."
+  license: NOASSERTION
+  homepage: https://sparklost.github.io/endcord
+  head: 178a785
+  archived: false
+  latestVersion: "1.6.0"
+  latestRelease: "1.6.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T22:13:07Z
+timeline:
+  created: 2025-01-05
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-12
+  lastRelease: 2026-11-12
+  lastPrerelease: 
+popularity:
+  star: 1050
+  watcher: 7
+  fork: 25
+  release: 11
+  contributor: 1
+  pullRequest: 24
+  issue: 146
+language:
+  Python: 1971462
+  Shell: 31937
+  Cython: 23820
+  HTML: 4485
+totalBytes: 2031704
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 1
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 9
+    openIssue: 1
+    commit: 65
+  last60d:
+    since: 2026-10-03
+    release: 1
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 14
+    openIssue: 3
+    commit: 89
+  last90d:
+    since: 2026-09-03
+    release: 2
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 22
+    openIssue: 3
+    commit: 128
+  last180d:
+    since: 2026-06-05
+    release: 6
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 42
+    openIssue: 3
+    commit: 248
+  last360d:
+    since: 2025-12-07
+    release: 11
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 107
+    openIssue: 3
+    commit: 483
+  last720d:
+    since: 2024-12-12
+    release: 11
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 143
+    openIssue: 3
+    commit: 848
+total:
+  release: 11
+  mergedPR: 0
+  openPR: 0
+  closedIssue: 143
+  openIssue: 3
+  commit: 848
+---
+path: /home/runner/.x-repo/github.com/sparklost/endcord
+collectedAt: 2026-12-02T22:13:10Z
+loc:
+  Python:
+    code: 41027
+    comments: 1677
+    blanks: 4829
+    files: 61
+  Json:
+    code: 3946
+    comments: 0
+    blanks: 0
+    files: 1
+  Sh:
+    code: 756
+    comments: 55
+    blanks: 102
+    files: 3
+  Cython:
+    code: 518
+    comments: 128
+    blanks: 128
+    files: 5
+  Ini:
+    code: 189
+    comments: 0
+    blanks: 0
+    files: 5
+  Protobuf:
+    code: 59
+    comments: 32
+    blanks: 10
+    files: 2
+  Toml:
+    code: 51
+    comments: 1
+    blanks: 3
+    files: 1
+  Html:
+    code: 42
+    comments: 0
+    blanks: 8
+    files: 1
+  Svg:
+    code: 16
+    comments: 0
+    blanks: 0
+    files: 4
+  Markdown:
+    code: 0
+    comments: 1862
+    blanks: 184
+    files: 8
+  Text:
+    code: 0
+    comments: 27
+    blanks: 5
+    files: 1
+total:
+  code: 46630
+  comments: 3787
+  blanks: 5274
+  files: 92
+---
+
+---
