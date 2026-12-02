@@ -14,11 +14,11 @@ x install endcord
 
 ## Code insight
 
-Total: **46,615** lines of code across **75** files in the top 5 languages.
+Total: **46,604** lines of code across **75** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 41,038 | 1,677 | 4,829 | 61 |
+| Python | 41,027 | 1,677 | 4,829 | 61 |
 | Json | 3,946 | 0 | 0 | 1 |
 | Sh | 756 | 55 | 102 | 3 |
 | Cython | 518 | 128 | 128 | 5 |
@@ -33,7 +33,7 @@ Total: **46,615** lines of code across **75** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.6.0` (2026-11-12)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **46,615** lines of code across **75** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 143 · **Open issues**: 3 · **Commits**: 844
+- **Releases**: 11 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 143 · **Open issues**: 3 · **Commits**: 848
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 0 | 0 | 9 | 1 | 61 |
-| last60d | 2026-10-02 | 1 | 0 | 0 | 14 | 3 | 85 |
-| 90d | 2026-09-02 | 2 | 0 | 0 | 22 | 3 | 124 |
-| last180d | 2026-06-04 | 6 | 0 | 0 | 43 | 3 | 244 |
-| 360d | 2025-12-06 | 11 | 0 | 0 | 107 | 3 | 479 |
-| last720d | 2024-12-11 | 11 | 0 | 0 | 143 | 3 | 844 |
+| 30d | 2026-11-02 | 1 | 0 | 0 | 9 | 1 | 65 |
+| last60d | 2026-10-03 | 1 | 0 | 0 | 14 | 3 | 89 |
+| 90d | 2026-09-03 | 2 | 0 | 0 | 22 | 3 | 128 |
+| last180d | 2026-06-05 | 6 | 0 | 0 | 42 | 3 | 248 |
+| 360d | 2025-12-07 | 11 | 0 | 0 | 107 | 3 | 483 |
+| last720d | 2024-12-12 | 11 | 0 | 0 | 143 | 3 | 848 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for endcord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:21:33Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:13:31Z._
