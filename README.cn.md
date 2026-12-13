@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-The most feature rich Discord TUI client.
+The most feature rich Discord/Fluxer/Spacebar TUI client.
 
 [![x-cmd/install — endcord Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/endcord.svg?lang=zh)](https://x-cmd.com/install/endcord)
 
@@ -14,26 +14,26 @@ x install endcord
 
 ## 代码洞察
 
-合计: **46,827** 行代码（覆盖前 5 种语言、共 **75** 个文件）。
+合计: **46,908** 行代码（覆盖前 5 种语言、共 **76** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 41,245 | 1,688 | 4,851 | 61 |
+| Python | 41,251 | 1,688 | 4,851 | 61 |
 | Json | 3,946 | 0 | 0 | 1 |
-| Sh | 756 | 55 | 102 | 3 |
+| Sh | 831 | 59 | 110 | 4 |
 | Cython | 518 | 128 | 128 | 5 |
 | Ini | 195 | 0 | 0 | 5 |
 
 ## 源代码
 
 - **上游仓库**: <https://github.com/sparklost/endcord>
-- **官网**: <https://sparklost.github.io/endcord>
+- **官网**: <https://donacord.github.io>
 - **许可证**: NOASSERTION
 
 ## 发布
 
 - **最新版本**: `1.6.0` (2026-11-12)
-- **最近提交**: 2026-12-11
+- **最近提交**: 2026-12-13
 - **Release 含资产**: 10 个
 
 ## 流行度
@@ -42,18 +42,18 @@ x install endcord
 
 ## 累计统计
 
-- **发布数**: 11 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 145 · **开放 issue**: 2 · **提交数**: 869
+- **发布数**: 11 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 145 · **开放 issue**: 2 · **提交数**: 875
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 0 | 0 | 4 | 1 | 72 |
-| last60d | 2026-10-13 | 1 | 0 | 0 | 11 | 2 | 105 |
-| 90d | 2026-09-13 | 2 | 0 | 0 | 22 | 2 | 141 |
-| last180d | 2026-06-15 | 6 | 0 | 0 | 43 | 2 | 269 |
-| 360d | 2025-12-17 | 11 | 0 | 0 | 108 | 2 | 486 |
-| last720d | 2024-12-22 | 11 | 0 | 0 | 145 | 2 | 869 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-18 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-23 | 11 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -79,4 +79,4 @@ endcord 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T14:49:33Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T13:26:03Z._
