@@ -14,13 +14,13 @@ x install endcord
 
 ## Code insight
 
-Total: **46,908** lines of code across **76** files in the top 5 languages.
+Total: **47,090** lines of code across **77** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 41,251 | 1,688 | 4,851 | 61 |
+| Python | 41,425 | 1,695 | 4,872 | 62 |
 | Json | 3,946 | 0 | 0 | 1 |
-| Sh | 831 | 59 | 110 | 4 |
+| Sh | 839 | 59 | 110 | 4 |
 | Cython | 518 | 128 | 128 | 5 |
 | Ini | 195 | 0 | 0 | 5 |
 
@@ -33,27 +33,27 @@ Total: **46,908** lines of code across **76** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.6.0` (2026-11-12)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 1,056 · **Forks**: 25 · **Open issues**: 147 · **Contributors**: 1
+- **Stars**: 1,056 · **Forks**: 26 · **Open issues**: 147 · **Contributors**: 1
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 145 · **Open issues**: 2 · **Commits**: 875
+- **Releases**: 11 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 145 · **Open issues**: 2 · **Commits**: 880
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 11 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for endcord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:26:02Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:33:57Z._
