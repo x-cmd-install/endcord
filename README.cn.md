@@ -14,13 +14,13 @@ x install endcord
 
 ## 代码洞察
 
-合计: **47,131** 行代码（覆盖前 5 种语言、共 **77** 个文件）。
+合计: **47,143** 行代码（覆盖前 5 种语言、共 **77** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 41,466 | 1,695 | 4,874 | 62 |
+| Python | 41,477 | 1,695 | 4,874 | 62 |
 | Json | 3,946 | 0 | 0 | 1 |
-| Sh | 839 | 59 | 110 | 4 |
+| Sh | 840 | 58 | 109 | 4 |
 | Cython | 518 | 128 | 128 | 5 |
 | Ini | 195 | 0 | 0 | 5 |
 
@@ -32,43 +32,43 @@ x install endcord
 
 ## 发布
 
-- **最新版本**: `1.6.0` (2026-11-12)
-- **最近提交**: 2026-12-15
+- **最新版本**: `1.6.1` (2026-12-16)
+- **最近提交**: 2026-12-16
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 1,057 · **Fork**: 26 · **开放 issue**: 148 · **贡献者**: 1
+- **Star**: 1,058 · **Fork**: 26 · **开放 issue**: 148 · **贡献者**: 1
 
 ## 累计统计
 
-- **发布数**: 11 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 147 · **开放 issue**: 1 · **提交数**: 885
+- **发布数**: 12 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 147 · **开放 issue**: 1 · **提交数**: 889
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-20 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-25 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-16 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-17 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-19 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-21 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-26 | 12 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [endcord-1.6.0-linux.tar.gz](https://github.com/sparklost/endcord/releases/download/1.6.0/endcord-1.6.0-linux.tar.gz) | 51.1 MiB | `native/unknown` |
-| [endcord-1.6.0-macos-arm64.zip](https://github.com/sparklost/endcord/releases/download/1.6.0/endcord-1.6.0-macos-arm64.zip) | 43.9 MiB | `native/darwin/arm64` |
-| [endcord-1.6.0-macos-x86_64.zip](https://github.com/sparklost/endcord/releases/download/1.6.0/endcord-1.6.0-macos-x86_64.zip) | 51.0 MiB | `native/darwin/x64` |
-| [endcord-1.6.0-windows.zip](https://github.com/sparklost/endcord/releases/download/1.6.0/endcord-1.6.0-windows.zip) | 47.4 MiB | `native/win/x64` |
-| [endcord-gui-1.6.0-linux.tar.gz](https://github.com/sparklost/endcord/releases/download/1.6.0/endcord-gui-1.6.0-linux.tar.gz) | 53.4 MiB | `native/unknown` |
-| [endcord-gui-1.6.0-windows.zip](https://github.com/sparklost/endcord/releases/download/1.6.0/endcord-gui-1.6.0-windows.zip) | 57.0 MiB | `native/win/x64` |
-| [endcord-lite-1.6.0-linux.tar.gz](https://github.com/sparklost/endcord/releases/download/1.6.0/endcord-lite-1.6.0-linux.tar.gz) | 18.5 MiB | `native/unknown` |
-| [endcord-lite-1.6.0-macos-arm64.zip](https://github.com/sparklost/endcord/releases/download/1.6.0/endcord-lite-1.6.0-macos-arm64.zip) | 19.5 MiB | `native/darwin/arm64` |
-| [endcord-lite-1.6.0-macos-x86_64.zip](https://github.com/sparklost/endcord/releases/download/1.6.0/endcord-lite-1.6.0-macos-x86_64.zip) | 21.9 MiB | `native/darwin/x64` |
-| [endcord-lite-1.6.0-windows.zip](https://github.com/sparklost/endcord/releases/download/1.6.0/endcord-lite-1.6.0-windows.zip) | 21.5 MiB | `native/win/x64` |
+| [donacord-1.6.1-linux.tar.gz](https://github.com/sparklost/endcord/releases/download/1.6.1/donacord-1.6.1-linux.tar.gz) | 46.7 MiB | `native/unknown` |
+| [donacord-1.6.1-macos-arm64.zip](https://github.com/sparklost/endcord/releases/download/1.6.1/donacord-1.6.1-macos-arm64.zip) | 46.4 MiB | `native/darwin/arm64` |
+| [donacord-1.6.1-macos-x86_64.zip](https://github.com/sparklost/endcord/releases/download/1.6.1/donacord-1.6.1-macos-x86_64.zip) | 52.7 MiB | `native/darwin/x64` |
+| [donacord-1.6.1-windows.zip](https://github.com/sparklost/endcord/releases/download/1.6.1/donacord-1.6.1-windows.zip) | 50.1 MiB | `native/win/x64` |
+| [donacord-gui-1.6.1-linux.tar.gz](https://github.com/sparklost/endcord/releases/download/1.6.1/donacord-gui-1.6.1-linux.tar.gz) | 49.1 MiB | `native/unknown` |
+| [donacord-gui-1.6.1-windows.zip](https://github.com/sparklost/endcord/releases/download/1.6.1/donacord-gui-1.6.1-windows.zip) | 59.9 MiB | `native/win/x64` |
+| [donacord-lite-1.6.1-linux.tar.gz](https://github.com/sparklost/endcord/releases/download/1.6.1/donacord-lite-1.6.1-linux.tar.gz) | 18.5 MiB | `native/unknown` |
+| [donacord-lite-1.6.1-macos-arm64.zip](https://github.com/sparklost/endcord/releases/download/1.6.1/donacord-lite-1.6.1-macos-arm64.zip) | 20.4 MiB | `native/darwin/arm64` |
+| [donacord-lite-1.6.1-macos-x86_64.zip](https://github.com/sparklost/endcord/releases/download/1.6.1/donacord-lite-1.6.1-macos-x86_64.zip) | 22.8 MiB | `native/darwin/x64` |
+| [donacord-lite-1.6.1-windows.zip](https://github.com/sparklost/endcord/releases/download/1.6.1/donacord-lite-1.6.1-windows.zip) | 22.2 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -79,4 +79,4 @@ endcord 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T19:43:08Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T11:53:03Z._
