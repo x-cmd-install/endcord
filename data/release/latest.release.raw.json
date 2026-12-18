@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 48949789,
       "digest": "sha256:6301031f03f237df71f05e8621cd3b18524f97cd4c06697cf7ac26eb3c85dced",
-      "download_count": 22,
+      "download_count": 30,
       "created_at": "2026-12-16T01:26:35Z",
       "updated_at": "2026-12-16T01:26:38Z",
       "browser_download_url": "https://github.com/sparklost/donacord/releases/download/1.6.1/donacord-1.6.1-linux.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 52490326,
       "digest": "sha256:cf8c49c47c14edf9dbca7ae618df1027d12612de6e80f4c08c03d8e534bfe793",
-      "download_count": 9,
+      "download_count": 13,
       "created_at": "2026-12-16T01:26:35Z",
       "updated_at": "2026-12-16T01:26:41Z",
       "browser_download_url": "https://github.com/sparklost/donacord/releases/download/1.6.1/donacord-1.6.1-windows.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 51435390,
       "digest": "sha256:6e42efcdd70c3851973aac31a0f5105dc4784e6e99f3346a8239dc537d429eb8",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-16T01:26:35Z",
       "updated_at": "2026-12-16T01:26:39Z",
       "browser_download_url": "https://github.com/sparklost/donacord/releases/download/1.6.1/donacord-gui-1.6.1-linux.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 62764248,
       "digest": "sha256:86bad104fe8eacb0ff6bcccc437c9fee088a1574e9227022fa6b7acb5751dad0",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-16T01:26:34Z",
       "updated_at": "2026-12-16T01:26:39Z",
       "browser_download_url": "https://github.com/sparklost/donacord/releases/download/1.6.1/donacord-gui-1.6.1-windows.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 19436243,
       "digest": "sha256:fd361da00e9a1c13921c7fa736b3fa079629b243bf23a1a3bcc47d12468139d1",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-16T01:26:35Z",
       "updated_at": "2026-12-16T01:26:37Z",
       "browser_download_url": "https://github.com/sparklost/donacord/releases/download/1.6.1/donacord-lite-1.6.1-linux.tar.gz"
