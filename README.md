@@ -14,11 +14,11 @@ x install endcord
 
 ## Code insight
 
-Total: **47,204** lines of code across **77** files in the top 5 languages.
+Total: **47,225** lines of code across **77** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 41,538 | 1,696 | 4,882 | 62 |
+| Python | 41,559 | 1,696 | 4,882 | 62 |
 | Json | 3,946 | 0 | 0 | 1 |
 | Sh | 840 | 58 | 109 | 4 |
 | Cython | 518 | 128 | 128 | 5 |
@@ -38,22 +38,22 @@ Total: **47,204** lines of code across **77** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,058 · **Forks**: 26 · **Open issues**: 151 · **Contributors**: 1
+- **Stars**: 1,058 · **Forks**: 26 · **Open issues**: 152 · **Contributors**: 1
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 147 · **Open issues**: 4 · **Commits**: 892
+- **Releases**: 12 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 150 · **Open issues**: 2 · **Commits**: 895
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-18 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-18 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-20 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-22 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-27 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-18 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-19 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-21 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-23 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-28 | 12 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for endcord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:19:05Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:11:27Z._
