@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-The most feature rich Discord/Fluxer/Spacebar TUI client.
+The most feature rich Discord, Fluxer an Spacebar TUI client.
 
 [![x-cmd/install — endcord Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/endcord.svg)](https://x-cmd.com/install/endcord)
 
@@ -14,13 +14,13 @@ x install endcord
 
 ## Code insight
 
-Total: **47,286** lines of code across **77** files in the top 5 languages.
+Total: **47,288** lines of code across **77** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 41,620 | 1,702 | 4,886 | 62 |
 | Json | 3,946 | 0 | 0 | 1 |
-| Sh | 840 | 58 | 109 | 4 |
+| Sh | 842 | 58 | 109 | 4 |
 | Cython | 518 | 128 | 128 | 5 |
 | Ini | 195 | 0 | 0 | 5 |
 
@@ -33,7 +33,7 @@ Total: **47,286** lines of code across **77** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.6.1` (2026-12-16)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **47,286** lines of code across **77** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 150 · **Open issues**: 2 · **Commits**: 899
+- **Releases**: 12 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 150 · **Open issues**: 2 · **Commits**: 901
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-30 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-21 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-31 | 12 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for endcord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:56:21Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:25:54Z._
