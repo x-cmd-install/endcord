@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 48949789,
       "digest": "sha256:6301031f03f237df71f05e8621cd3b18524f97cd4c06697cf7ac26eb3c85dced",
-      "download_count": 101,
+      "download_count": 108,
       "created_at": "2026-12-16T01:26:35Z",
       "updated_at": "2026-12-16T01:26:38Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.1/donacord-1.6.1-linux.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 52490326,
       "digest": "sha256:cf8c49c47c14edf9dbca7ae618df1027d12612de6e80f4c08c03d8e534bfe793",
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2026-12-16T01:26:35Z",
       "updated_at": "2026-12-16T01:26:41Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.1/donacord-1.6.1-windows.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 51435390,
       "digest": "sha256:6e42efcdd70c3851973aac31a0f5105dc4784e6e99f3346a8239dc537d429eb8",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-12-16T01:26:35Z",
       "updated_at": "2026-12-16T01:26:39Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.1/donacord-gui-1.6.1-linux.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 23309387,
       "digest": "sha256:415c544b491b657649f75534e0dad297822d80bcfae410ac9799d5a7534b3ca3",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-16T01:26:35Z",
       "updated_at": "2026-12-16T01:26:37Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.1/donacord-lite-1.6.1-windows.zip"
