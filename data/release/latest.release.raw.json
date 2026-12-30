@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 48912819,
       "digest": "sha256:c99a39f800cebeecc32e264ed0022536869578e56c1ed002e3577279564ad137",
-      "download_count": 26,
+      "download_count": 40,
       "created_at": "2026-12-26T20:23:53Z",
       "updated_at": "2026-12-26T20:23:55Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.2/donacord-1.6.2-linux.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 48631665,
       "digest": "sha256:982c6391d48518f8f05adce0b64e71ab03d7ec480c21cf0b0baf0c711719950d",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-26T20:23:53Z",
       "updated_at": "2026-12-26T20:23:56Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.2/donacord-1.6.2-macos-arm64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 55244581,
       "digest": "sha256:fe1aa94cdb78e079ae8a7c3d535d868a949beeb20d04f0c4227bf761d271efa8",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-26T20:23:53Z",
       "updated_at": "2026-12-26T20:23:56Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.2/donacord-1.6.2-macos-x86_64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 52513045,
       "digest": "sha256:6e90fdd08d31ed7b7f4f8415ff01a388104a9e5dffd82e3b3480b55a7e917d4e",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-26T20:23:53Z",
       "updated_at": "2026-12-26T20:23:56Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.2/donacord-1.6.2-windows.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 51410771,
       "digest": "sha256:638d3e0ee58395b0f74dfd5738a9bd4360d9720283a30b1da2cf0887d66e158e",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-26T20:23:53Z",
       "updated_at": "2026-12-26T20:23:58Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.2/donacord-gui-1.6.2-linux.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 63126620,
       "digest": "sha256:884cd0add5d838526ea76cfa5a6c80b743c3d42d777f9456f5cd631da883e001",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-26T20:23:53Z",
       "updated_at": "2026-12-26T20:23:56Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.2/donacord-gui-1.6.2-windows.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 19397108,
       "digest": "sha256:8d95535053b433b7b99b9e88984a064fbd39cc0ffed224532274cdedf2c607ee",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-26T20:23:53Z",
       "updated_at": "2026-12-26T20:23:55Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.2/donacord-lite-1.6.2-linux.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 21335500,
       "digest": "sha256:ebe0f6090a4e649739208c45c090d68e9861a5d6ae5d2ac67efb5e65f8a21e0c",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-26T20:23:53Z",
       "updated_at": "2026-12-26T20:24:07Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.2/donacord-lite-1.6.2-macos-arm64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 23858635,
       "digest": "sha256:7d3145c5e4a0508545d6651ae25a6e3e98c46aec2c46692efd1e3306d19e8e92",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-26T20:23:56Z",
       "updated_at": "2026-12-26T20:23:57Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.2/donacord-lite-1.6.2-macos-x86_64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 23329962,
       "digest": "sha256:ba7dfacb6d76ca3b2eb84653a9b26ed0f057ca74183363720058f5c07c3c6dd1",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-26T20:23:56Z",
       "updated_at": "2026-12-26T20:24:12Z",
       "browser_download_url": "https://github.com/donacord/donacord/releases/download/1.6.2/donacord-lite-1.6.2-windows.zip"
